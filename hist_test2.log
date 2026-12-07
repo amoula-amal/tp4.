@@ -1,0 +1,49 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.9)
+
+2026-11-07T16:51:23.720Z  INFO 22160 --- [historique-service] [           main] c.e.h.HistoriqueServiceApplication       : Starting HistoriqueServiceApplication v0.0.1-SNAPSHOT using Java 17.0.20.1 with PID 22160 (C:\Users\AMOULA\Documents\TP_Microservices\calculatrice-spring-cloud\historique-service\target\historique-service-0.0.1-SNAPSHOT.jar started by AMOULA in C:\Users\AMOULA\Documents\TP_Microservices\calculatrice-spring-cloud)
+2026-11-07T16:51:23.725Z  INFO 22160 --- [historique-service] [           main] c.e.h.HistoriqueServiceApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-07T16:51:24.732Z  INFO 22160 --- [historique-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=3a32669d-5cc0-39ee-b5f7-1ba1d2a76fbf
+2026-11-07T16:51:25.152Z  INFO 22160 --- [historique-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2026-11-07T16:51:25.169Z  INFO 22160 --- [historique-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-07T16:51:25.171Z  INFO 22160 --- [historique-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-07T16:51:25.206Z  INFO 22160 --- [historique-service] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1416 ms
+2026-11-07T16:51:25.836Z DEBUG 22160 --- [historique-service] [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 7 mappings in 'requestMappingHandlerMapping'
+2026-11-07T16:51:25.860Z DEBUG 22160 --- [historique-service] [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-11-07T16:51:25.963Z DEBUG 22160 --- [historique-service] [           main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-11-07T16:51:26.009Z DEBUG 22160 --- [historique-service] [           main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-11-07T16:51:27.290Z  INFO 22160 --- [historique-service] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-11-07T16:51:28.438Z  INFO 22160 --- [historique-service] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-11-07T16:51:28.465Z  INFO 22160 --- [historique-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-11-07T16:51:28.517Z  WARN 22160 --- [historique-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-11-07T16:51:28.544Z  INFO 22160 --- [historique-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-11-07T16:51:28.576Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-11-07T16:51:28.582Z  INFO 22160 --- [historique-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-11-07T16:51:28.592Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-11-07T16:51:28.593Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-11-07T16:51:28.594Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-11-07T16:51:28.594Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-11-07T16:51:28.594Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-11-07T16:51:28.594Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-11-07T16:51:28.594Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-11-07T16:51:28.816Z DEBUG 22160 --- [historique-service] [           main] o.s.web.client.DefaultRestClient         : Reading to [com.netflix.discovery.shared.Applications]
+2026-11-07T16:51:28.850Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-11-07T16:51:28.853Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-11-07T16:51:28.856Z  INFO 22160 --- [historique-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-11-07T16:51:28.859Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1794070288858 with initial instances count: 2
+2026-11-07T16:51:28.864Z  INFO 22160 --- [historique-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application HISTORIQUE-SERVICE with eureka with status UP
+2026-11-07T16:51:28.864Z  INFO 22160 --- [historique-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1794070288864, current=UP, previous=STARTING]
+2026-11-07T16:51:28.867Z  INFO 22160 --- [historique-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_HISTORIQUE-SERVICE/localhost:historique-service:8082: registering service...
+2026-11-07T16:51:28.893Z DEBUG 22160 --- [historique-service] [foReplicator-%d] o.s.web.client.DefaultRestClient         : Writing [InstanceInfo [instanceId = localhost:historique-service:8082, appName = HISTORIQUE-SERVICE, hostName = localhost, status = UP, ipAddr = 192.168.56.1, port = 8082, securePort = 443, dataCenterInfo = com.netflix.appinfo.MyDataCenterInfo@105c09ad] as "application/json" with org.springframework.http.converter.json.MappingJackson2HttpMessageConverter
+2026-11-07T16:51:28.928Z  INFO 22160 --- [historique-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_HISTORIQUE-SERVICE/localhost:historique-service:8082 - registration status: 204
+2026-11-07T16:51:28.935Z  INFO 22160 --- [historique-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2026-11-07T16:51:28.936Z  INFO 22160 --- [historique-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8082
+2026-11-07T16:51:30.105Z  INFO 22160 --- [historique-service] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-11-07T16:51:30.128Z  INFO 22160 --- [historique-service] [           main] c.e.h.HistoriqueServiceApplication       : Started HistoriqueServiceApplication in 8.318 seconds (process running for 9.067)
